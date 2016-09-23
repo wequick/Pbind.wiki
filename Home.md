@@ -27,7 +27,7 @@ Pbind的全称是Property Binding，基于iOS的Plist配置文件实现的一套
 2. 官方脚本：JavascriptCore + Runtime + Javascript （代表框架[JSPatch](https://github.com/bang590/JSPatch)）
 3. 第三方脚本：LuaEngine + Lua（代表框架[LuaView](https://github.com/alibaba/LuaViewSDK)）
 
-这里面其实就是两个核心的诉求：
+组件化跟插件化从根本上来说其实就是两个核心的诉求：
 
 1. 提高开发效率
 2. 动态更新能力
